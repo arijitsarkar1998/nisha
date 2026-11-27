@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Nisha ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--blush:#ffe4ec;--rose:#f7a8c0;--deep:#d6336c;--crim:#9b1b3f;--ivory:#fff8f6;--gold:#e8c07d;
+--serif:'Cormorant Garamond',Georgia,serif;--script:'Great Vibes',cursive;--sans:'Nunito',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{font-family:var(--sans);color:var(--ivory);background:radial-gradient(circle at 50% 30%,#7a1f45,#3a0b24 70%);-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 20% 80%,rgba(247,168,192,.25),transparent 40%),radial-gradient(circle at 80% 20%,rgba(214,51,108,.3),transparent 40%);animation:glow 8s ease-in-out infinite alternate;pointer-events:none}
+@keyframes glow{to{opacity:.5;transform:scale(1.1)}}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.fl{position:absolute;bottom:-40px;animation:rise linear forwards;opacity:.8}
+@keyframes rise{to{transform:translateY(-110vh) translateX(var(--dx)) rotate(40deg);opacity:0}}
+.pt{position:absolute;top:-30px;width:12px;height:16px;background:linear-gradient(135deg,var(--rose),var(--deep));border-radius:80% 0 80% 0;animation:fall linear forwards;opacity:.85}
+@keyframes fall{to{transform:translateY(112vh) translateX(var(--dx)) rotate(540deg)}}
+.scene{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;padding:1.5rem 1.2rem 4rem;text-align:center;opacity:0;visibility:hidden;transform:scale(1.04);filter:blur(8px);transition:all .9s ease;overflow-y:auto}
+.scene.on{opacity:1;visibility:visible;transform:none;filter:none}
+h1,h2{font-family:var(--serif);font-weight:600}
+h2{font-size:clamp(1.8rem,6vw,2.8rem);color:var(--blush)}
+.script{font-family:var(--script);font-size:clamp(3.6rem,17vw,8rem);line-height:1.35;padding:.05em .3em .2em;display:inline-block;max-width:100%;background:linear-gradient(90deg,#fff,var(--rose),#fff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(247,168,192,.5);filter:drop-shadow(0 0 18px rgba(247,168,192,.5))}
+.sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,4vw,1.5rem);color:var(--blush);opacity:.9}
+.btn{font:600 1rem var(--sans);padding:.9rem 2rem;border:0;border-radius:99px;color:#fff;background:linear-gradient(135deg,var(--deep),var(--crim));box-shadow:0 8px 30px rgba(214,51,108,.5);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px) scale(1.04)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.btn.ghost{background:rgba(255,255,255,.12);box-shadow:none;border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.big{font-size:3.2rem;display:inline-block;animation:pulse 1.2s infinite;filter:drop-shadow(0 0 14px var(--deep))}
+/* envelope */
+.env{position:relative;width:min(300px,80vw);height:200px;cursor:pointer;perspective:900px;animation:float 3.5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.env .back{position:absolute;inset:0;background:#e98aa8;border-radius:8px}
+.env .paper{position:absolute;left:8%;right:8%;top:6%;height:85%;background:var(--ivory);border-radius:6px;transition:transform 1s .5s ease;display:flex;align-items:center;justify-content:center;font-family:var(--script);font-size:2rem;color:var(--crim)}
+.env .front{position:absolute;inset:0;border-radius:8px;background:linear-gradient(135deg,transparent 50%,#f4a0ba 50%) left/50% 100% no-repeat,linear-gradient(225deg,transparent 50%,#f4a0ba 50%) right/50% 100% no-repeat,linear-gradient(0deg,#f7b6cb,#f7b6cb) bottom/100% 55% no-repeat}
+.env .flap{position:absolute;left:0;right:0;top:0;height:60%;background:#d6336c;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;backface-visibility:visible}
+.env .seal{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff6b94,var(--crim));display:grid;place-items:center;z-index:3;box-shadow:0 4px 14px rgba(0,0,0,.4);font-size:1.5rem;transition:all .4s}
+.env.open .flap{transform:rotateX(180deg);z-index:0}.env.open .seal{transform:scale(0);opacity:0}.env.open .paper{transform:translateY(-70%)}
+/* letter */
+.letter{width:min(560px,94vw);max-height:68vh;overflow-y:auto;padding:2rem 1.6rem;border-radius:6px;color:#4a1a2a;text-align:left;background:repeating-linear-gradient(transparent 0 31px,rgba(214,51,108,.12) 31px 32px),var(--ivory);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.letter p{font-family:var(--serif);font-size:clamp(1.15rem,4vw,1.4rem);line-height:32px;margin-bottom:32px;min-height:32px}
+.sig{font-family:var(--script)!important;font-size:2.2rem!important;color:var(--deep)}
+.cur::after{content:"|";animation:blink 1s infinite}@keyframes blink{50%{opacity:0}}
+/* gallery */
+.gal{display:flex;gap:1.2rem;overflow-x:auto;width:100%;padding:1.5rem 1rem;scroll-snap-type:x mandatory}
+.pol{flex:0 0 220px;background:#fff;padding:12px 12px 16px;border-radius:4px;color:#4a1a2a;cursor:pointer;scroll-snap-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4);transform:rotate(var(--r));transition:transform .3s;margin-inline:auto}
+.pol:hover{transform:rotate(0) scale(1.06)}
+.ph{height:200px;display:grid;place-items:center;font-size:4rem;background:linear-gradient(135deg,var(--blush),var(--rose));background-size:cover;background-position:center}
+.pol b{display:block;margin-top:.7rem;font:600 1.15rem var(--serif)}.pol small{opacity:.6}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(40,5,20,.9);display:none;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1.5rem;backdrop-filter:blur(8px)}
+.lb.on{display:flex}.lb .ph{width:min(360px,85vw);height:min(360px,50vh);border-radius:8px}
+/* reasons */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:.9rem;width:min(640px,94vw)}
+.card{aspect-ratio:1;perspective:600px;cursor:pointer;background:none;border:0;color:inherit;font:inherit}
+.card i{position:absolute;inset:0;display:grid;place-items:center;border-radius:18px;padding:.5rem;font-style:normal;backface-visibility:hidden;transition:transform .7s}
+.card{position:relative}
+.card .f{font-size:2.4rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px)}
+.card .b{background:linear-gradient(135deg,var(--blush),var(--rose));color:var(--crim);font:600 .95rem/1.25 var(--serif);transform:rotateY(180deg)}
+.card.flip .f{transform:rotateY(180deg)}.card.flip .b{transform:rotateY(0)}
+/* question */
+.qa{display:flex;gap:1rem;align-items:center;justify-content:center;flex-wrap:wrap;min-height:120px;width:100%;position:relative}
+#no{transition:transform .3s}
+.nav{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:.5rem}
+.nav span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.3);transition:.4s}.nav .a{background:var(--rose);transform:scale(1.5);box-shadow:0 0 10px var(--rose)}
+#mus{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:30;display:none;align-items:center;gap:.5rem;padding:.4rem .7rem;border-radius:99px;background:rgba(0,0,0,.35);backdrop-filter:blur(8px)}
+#mus button{background:none;border:0;font-size:1.3rem;cursor:pointer}#mus input{width:70px;accent-color:var(--deep)}
+.fin{font-family:var(--serif);font-size:clamp(1.5rem,5.5vw,2.6rem);line-height:1.5;max-width:700px}
+.fin p{opacity:0;animation:up 1.4s forwards}@keyframes up{from{transform:translateY(20px)}to{opacity:1}}
+#w-name{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(3.6rem,18vw,7rem);letter-spacing:.03em;background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff;-webkit-text-fill-color:#fff;filter:none;text-shadow:0 0 28px rgba(247,168,192,.85),0 3px 0 rgba(155,27,63,.55)}
+@media(max-width:600px){.scene{justify-content:safe center;gap:1rem;padding:1.2rem 1rem 4.5rem}.btn{min-height:48px;width:min(100%,300px)}.btn,.card,.env,.pol{touch-action:manipulation}.grid{grid-template-columns:repeat(3,1fr);gap:.6rem}.card .f{font-size:1.8rem}.card .b{font-size:.78rem}.letter{padding:1.4rem 1.1rem;max-height:60vh}.env{height:180px}#mus{padding:.3rem .5rem}#mus input{width:56px}.qa{flex-direction:column}}
+@media(hover:none){.btn:hover,.pol:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<div id="fx"></div>
+<div id="mus"><button id="mt" aria-label="Play or pause music">🎵</button><input id="mv" type="range" min="0" max="1" step=".05" value=".5" aria-label="Volume"></div>
+
+<section class="scene" id="s0"><div class="sub" id="w-pre"></div><h1 class="script" id="w-name"></h1><p class="sub" id="w-sub"></p><button class="btn pulse" id="start"></button></section>
+
+<section class="scene" id="s1"><p class="sub" id="e-hint"></p><div class="env" id="env" role="button" tabindex="0" aria-label="Open the envelope"><div class="back"></div><div class="paper" id="e-to"></div><div class="front"></div><div class="flap"></div><div class="seal">❤️</div></div></section>
+
+<section class="scene" id="s2"><div class="letter" id="letter"></div><div><button class="btn ghost" id="skip">Skip ✨</button> <button class="btn" id="n2" style="display:none">Continue 💌</button></div></section>
+
+<section class="scene" id="s4"><h2 id="r-title"></h2><p class="sub" id="r-count"></p><div class="grid" id="grid"></div><button class="btn" id="n4" disabled>Continue 💗</button></section>
+
+<section class="scene" id="s5"><span class="big">💝</span><h2 id="q-text"></h2><p class="sub" id="q-msg">&nbsp;</p><div class="qa"><button class="btn" id="yes"></button><button class="btn ghost" id="no"></button></div><div id="after" style="display:none;flex-direction:column;gap:.8rem;align-items:center"><a class="btn wa" id="wa1" target="_blank" rel="noopener" style="text-decoration:none">Send my reply on WhatsApp 💬</a><button class="btn ghost" id="cont">Continue ❤️</button></div></section>
+
+<section class="scene" id="s6"><div class="fin" id="fin"></div><div class="script" style="font-size:3.5rem" id="f-sig"></div><a class="btn wa" id="wa2" target="_blank" rel="noopener" style="text-decoration:none">Send my reply on WhatsApp 💬</a><button class="btn ghost" id="replay">Replay 🔁</button></section>
+
+<div class="nav" id="nav"></div>
+
+<script>
+/* ===== EDIT ONLY THIS BLOCK TO PERSONALISE ===== */
+const CONFIG={
+ name:"Nisha",
+ welcome:{pre:"Something special for",sub:"I made this just for you…",btn:"Tap to begin ❤️"},
+ envelope:{hint:"A letter is waiting. Tap to open it",to:"For Nisha"},
+ letter:{paragraphs:[
+  "My dearest Nisha,",
+  "I don’t know how to say this properly, so I built you a little corner of the internet instead.",
+  "Since you came into my life, ordinary days have turned soft and golden. Your laugh is my favourite sound, and your smile is the best part of my day.",
+  "Thank you for being you: kind, brave, beautifully real. I’m so grateful for every moment we share, and I can’t wait for all the ones to come."],
+  signature:"Yours, always ❤️"},
+ reasons:{title:"Why you’re so special",count:"discovered",items:[
+  "Your smile lights up every room","Your kindness is effortless","You make me laugh like no one else","You listen with your whole heart","Your eyes feel like home","You believe in me","You’re beautiful inside and out","You make ordinary days magical","Your hugs fix everything","You are simply you, and that’s perfect"]},
+ question:{text:"Will you be in a relationship with me? ❤️",yes:"Yes! 💖",no:"No",
+  noMessages:["Are you sure? 🥺","Think again, please…","My heart is breaking 💔","Pretty please? 🌹","The No button is shy 🙈","Just say Yes! 😘"],
+  yesMessage:"You just made me the happiest person alive! 🎉"},
+ finale:{lines:["Thank you for being my person.","Every day with you is my favourite day.","I love you, Nisha, today, tomorrow and always. ❤️"],signature:"Forever yours"},
+ music:{volume:.5},
+ whatsapp:{number:"918250654236",text:"Yes! I will be in a relationship with you ❤️"}
+};
+/* ===== ENGINE ===== */
+const $=id=>document.getElementById(id),C=CONFIG;
+const scenes=[...document.querySelectorAll('.scene')];let cur=-1;
+const nav=$('nav');scenes.forEach(()=>nav.appendChild(document.createElement('span')));
+function go(i){cur=i;scenes.forEach((s,k)=>s.classList.toggle('on',k==i));[...nav.children].forEach((d,k)=>d.classList.toggle('a',k==i));
+ if(i==2)typeLetter();if(i==5)finale();burst(i==5?30:12)}
+/* effects */
+const fx=$('fx'),small=innerWidth<600,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function el(c,html,css,ms){const e=document.createElement('div');e.className=c;if(html)e.textContent=html;e.style.cssText=css;fx.appendChild(e);setTimeout(()=>e.remove(),ms);return e}
+function heart(){const d=6+Math.random()*6;el('fl',['❤','💗','💖','💕','🌹'][Math.random()*5|0],`left:${Math.random()*100}%;font-size:${14+Math.random()*22}px;--dx:${Math.random()*80-40}px;animation-duration:${d}s`,d*1000)}
+function petal(){const d=7+Math.random()*6;el('pt','',`left:${Math.random()*100}%;--dx:${Math.random()*120-60}px;animation-duration:${d}s`,d*1000)}
+function burst(n){if(reduce)return;for(let i=0;i<n;i++)setTimeout(()=>{heart();petal()},i*60)}
+setInterval(()=>{if(document.hidden||reduce)return;heart();if(!small||Math.random()>.5)petal()},small?900:550);
+/* music (generated, no file needed) */
+let ac,master,tm,playing=false,step=0;
+const chords=[[220,261.6,329.6],[174.6,220,261.6],[261.6,329.6,392],[196,246.9,293.7]];
+function note(f,t,d=1.2){const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.25,t+.05);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(master);o.start(t);o.stop(t+d)}
+function tick(){const c=chords[(step/6|0)%4],t=ac.currentTime;note(c[step%3]*(step%6>2?2:1),t);if(step%6==0)note(c[0]/2,t,2.4);step++}
+function play(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(!master){master=ac.createGain();master.gain.value=$('mv').value;master.connect(ac.destination)}ac.resume();clearInterval(tm);tm=setInterval(tick,500);playing=true;$('mt').textContent='🎵'}catch(e){}}
+function pause(){clearInterval(tm);playing=false;$('mt').textContent='🔇'}
+$('mt').onclick=()=>playing?pause():play();
+$('mv').value=C.music.volume;$('mv').oninput=e=>{if(master)master.gain.value=e.target.value};
+/* scene 0-1 */
+$('w-pre').textContent=C.welcome.pre;$('w-name').textContent=C.name;$('w-sub').textContent=C.welcome.sub;$('start').textContent=C.welcome.btn;
+$('start').onclick=()=>{$('mus').style.display='flex';play();go(1)};
+$('e-hint').textContent=C.envelope.hint;$('e-to').textContent=C.envelope.to;
+function openEnv(){const e=$('env');if(e.classList.contains('open'))return;e.classList.add('open');burst(25);setTimeout(()=>go(2),2200)}
+$('env').onclick=openEnv;$('env').onkeydown=e=>{if(e.key=='Enter'||e.key==' ')openEnv()};
+/* letter */
+let typing=0;
+function typeLetter(){const box=$('letter');box.innerHTML='';$('n2').style.display='none';$('skip').style.display='';const id=++typing;
+ const ps=[...C.letter.paragraphs,C.letter.signature].map((t,i,a)=>{const p=document.createElement('p');if(i==a.length-1)p.className='sig';box.appendChild(p);return[p,t]});
+ const done=()=>{ps.forEach(([p,t])=>{p.textContent=t;p.classList.remove('cur')});$('skip').style.display='none';$('n2').style.display=''};
+ $('skip').onclick=()=>{typing++;done()};
+ (async()=>{for(const[p,t]of ps){p.classList.add('cur');for(const ch of t){if(id!=typing)return;p.textContent+=ch;box.scrollTop=box.scrollHeight;await new Promise(r=>setTimeout(r,28))}p.classList.remove('cur')}if(id==typing)done()})()}
+$('n2').onclick=()=>go(3);
+/* reasons */
+$('r-title').textContent=C.reasons.title;let found=0;const R=C.reasons.items,cnt=()=>$('r-count').textContent=`${found} / ${R.length} ${C.reasons.count}`;cnt();
+R.forEach(t=>{const c=document.createElement('button');c.className='card';c.innerHTML='<i class="f">💗</i><i class="b"></i>';c.lastChild.textContent=t;
+ c.onclick=()=>{if(c.classList.contains('flip'))return;c.classList.add('flip');found++;cnt();burst(4);if(found==R.length){$('n4').disabled=false;$('n4').classList.add('pulse')}};$('grid').appendChild(c)});
+$('n4').onclick=()=>go(4);
+/* question */
+const Q=C.question;$('q-text').textContent=Q.text;$('yes').textContent=Q.yes;$('no').textContent=Q.no;let nos=0;
+function dodge(e){if(e&&e.type=='pointerdown')e.preventDefault();$('q-msg').textContent=Q.noMessages[nos%Q.noMessages.length];nos++;
+ const n=$('no'),y=$('yes');n.style.position='fixed';const w=n.offsetWidth,h=n.offsetHeight;
+ n.style.left=Math.random()*(innerWidth-w-20)+10+'px';n.style.top=Math.random()*(innerHeight-h-80)+40+'px';
+ y.style.transform=`scale(${Math.min(1+nos*.15,2.2)})`;n.style.fontSize=Math.max(1-nos*.06,.6)+'rem'}
+$('no').onpointerenter=dodge;$('no').onpointerdown=dodge;
+const wa='https://wa.me/'+C.whatsapp.number+'?text='+encodeURIComponent(C.whatsapp.text);$('wa1').href=wa;$('wa2').href=wa;
+$('yes').onclick=()=>{$('q-msg').textContent=Q.yesMessage;burst(60);document.querySelector('.qa').style.display='none';$('after').style.display='flex'};
+$('cont').onclick=()=>go(5);
+/* finale */
+function finale(){const f=$('fin');f.innerHTML='';C.finale.lines.forEach((l,i)=>{const p=document.createElement('p');p.textContent=l;p.style.animationDelay=i*2+'s';f.appendChild(p)});
+ $('f-sig').textContent=C.finale.signature;[...f.children].length&&burst(40)}
+$('replay').onclick=()=>{nos=0;found=0;cnt();document.querySelectorAll('.card').forEach(c=>c.classList.remove('flip'));$('n4').disabled=true;
+ $('env').classList.remove('open');['no','yes'].forEach(i=>$(i).removeAttribute('style'));$('q-msg').innerHTML='&nbsp;';$('after').style.display='none';document.querySelector('.qa').style.display='';go(0)};
+go(0);
+</script>
+</body>
+</html>
